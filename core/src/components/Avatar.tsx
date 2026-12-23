@@ -22,6 +22,7 @@ import * as BaldingHair from '../components/hair/BaldingHair'
 import * as BuzzCut from '../components/hair/BuzzCut'
 import * as Afro from '../components/hair/Afro'
 import * as BobCut from '../components/hair/BobCut'
+import * as Bangs from '../components/hair/Bangs'
 
 import * as Beanie from '../components/hats/Beanie'
 import * as Turban from '../components/hats/Turban'
@@ -62,6 +63,7 @@ import { VNeck } from './clothing/VNeck'
 import { GraphQLGraphic } from './clothingGraphic/GraphQL'
 import { Tongue } from './mouths/Tongue'
 import { DressShirt } from './clothing/DressShirt'
+import { MonolidEyes } from './eyes/MonolidEyes'
 
 export const eyesMap = {
   normal: NormalEyes,
@@ -73,6 +75,7 @@ export const eyesMap = {
   dizzy: DizzyEyes,
   wink: WinkEyes,
   heart: HeartEyes,
+  monolid: MonolidEyes,
 }
 
 export const eyebrowsMap = {
@@ -103,6 +106,7 @@ export const hairMap = {
   buzz: BuzzCut,
   afro: Afro,
   bob: BobCut,
+  bangs: Bangs,
 }
 
 export const facialHairMap = {

@@ -24,6 +24,30 @@ export const colors = {
       base: '#754437',
       shadow: '#6B3D34',
     },
+    porcelain: {
+      base: '#FFE3D3',
+      shadow: '#F5C6B0',
+    },
+    tan: {
+      base: '#E0AC7E',
+      shadow: '#CC9468',
+    },
+    olive: {
+      base: '#C9A27A',
+      shadow: '#B58D66',
+    },
+    chestnut: {
+      base: '#8A5A3C',
+      shadow: '#764B32',
+    },
+    espresso: {
+      base: '#6A402E',
+      shadow: '#5A3527',
+    },
+    ebony: {
+      base: '#553326',
+      shadow: '#472A20',
+    },
   },
   hair: {
     blonde: {
@@ -53,6 +77,34 @@ export const colors = {
     pink: {
       base: '#D69AC7',
       shadow: '#C683B4',
+    },
+    darkBrown: {
+      base: '#4A2F23',
+      shadow: '#3B251C',
+    },
+    auburn: {
+      base: '#8E3B22',
+      shadow: '#77301C',
+    },
+    ginger: {
+      base: '#C4552B',
+      shadow: '#AE4823',
+    },
+    grey: {
+      base: '#B9B9C0',
+      shadow: '#9E9EA6',
+    },
+    platinum: {
+      base: '#F1E6C8',
+      shadow: '#DDD0AE',
+    },
+    green: {
+      base: '#5FC48A',
+      shadow: '#4AAE75',
+    },
+    purple: {
+      base: '#8E6BD8',
+      shadow: '#7757C2',
     },
   },
   lipColors: {
@@ -97,6 +149,42 @@ export const colors = {
     red: {
       base: '#D67070',
       shadow: '#C46565',
+    },
+    grey: {
+      base: '#9A9AA4',
+      shadow: '#82828C',
+    },
+    navy: {
+      base: '#2F3F73',
+      shadow: '#25335E',
+    },
+    teal: {
+      base: '#2BA39A',
+      shadow: '#228A82',
+    },
+    yellow: {
+      base: '#F2C14E',
+      shadow: '#DDAA36',
+    },
+    orange: {
+      base: '#EE8434',
+      shadow: '#D6702A',
+    },
+    pink: {
+      base: '#EC8FB4',
+      shadow: '#D9789F',
+    },
+    purple: {
+      base: '#7E5BD6',
+      shadow: '#6848BE',
+    },
+    tan: {
+      base: '#C08A55',
+      shadow: '#A47344',
+    },
+    brown: {
+      base: '#7A4B2E',
+      shadow: '#653D25',
     },
   },
   bgColors: {
