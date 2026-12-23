@@ -1,0 +1,23 @@
+{
+  "version": "0.4.0",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=10"
+  },
+  "peerDependencies": {
+    "react": ">=16"
+  },
+  "name": "beanheads",
+  "author": "Robert Broersma",
+  "module": "dist/beanheads.esm.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mi-netizen007/beanheads.git",
+    "directory": "core"
+  }
+}
