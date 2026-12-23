@@ -134,7 +134,7 @@ Type of eyebrows
 
 | Type                                                           | Required |
 | -------------------------------------------------------------- | -------- |
-| enum('raised', 'leftLowered', 'serious', 'angry', 'concerned') | No       |
+| enum('raised', 'leftLowered', 'serious', 'angry', 'concerned', 'none') | No       |
 
 ---
 
@@ -144,7 +144,7 @@ Type of eyes
 
 | Type                                                                                           | Required |
 | ---------------------------------------------------------------------------------------------- | -------- |
-| enum('normal', 'leftTwitch', 'happy', 'content', 'squint', 'simple', 'dizzy', 'wink', 'heart') | No       |
+| enum('normal', 'leftTwitch', 'happy', 'content', 'squint', 'simple', 'dizzy', 'wink', 'heart', 'big', 'alien', 'cyclops') | No       |
 
 ---
 
@@ -194,7 +194,7 @@ Type of hat
 
 | Type                                                                 | Required |
 | -------------------------------------------------------------------- | -------- |
-| enum('none', 'none2', 'none3', 'none4', 'none5', 'beanie', 'turban', 'none6', 'none7', 'none8', 'none9', 'none10', 'none11', 'none12', 'cap', 'cowboy', 'headphones') | No       |
+| enum('none', 'none2', 'none3', 'none4', 'none5', 'beanie', 'turban', 'none6', 'none7', 'none8', 'none9', 'none10', 'none11', 'none12', 'cap', 'cowboy', 'headphones', 'antennae') | No       |
 
 ---
 
@@ -265,7 +265,7 @@ The color of the skin
 
 | Type                                                     | Required |
 | -------------------------------------------------------- | -------- |
-| enum('light', 'yellow', 'brown', 'dark', 'red', 'black') | No       |
+| enum('light', 'yellow', 'brown', 'dark', 'red', 'black', 'alien', 'sky', 'lilac', 'moon') | No       |
 
 ---
 
