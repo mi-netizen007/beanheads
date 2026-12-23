@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 version=$(node -p "require('./core/package.json').version")
 source_commit=$(git rev-parse --short HEAD)
 
-(cd core && yarn install --ignore-engines && yarn build)
+(cd core && yarn install --ignore-engines && yarn test && yarn build)
 
 out=$(mktemp -d)
 git worktree add --quiet "$out" release 2>/dev/null || git worktree add --quiet --orphan -b release "$out"
