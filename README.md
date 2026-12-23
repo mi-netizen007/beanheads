@@ -124,7 +124,7 @@ The color of the clothes
 
 | Type                                           | Required |
 | ---------------------------------------------- | -------- |
-| enum('white', 'blue', 'black', 'green', 'red') | No       |
+| enum('white', 'blue', 'black', 'green', 'red', 'grey', 'navy', 'teal', 'yellow', 'orange', 'pink', 'purple', 'tan', 'brown') | No       |
 
 ---
 
@@ -144,7 +144,7 @@ Type of eyes
 
 | Type                                                                                           | Required |
 | ---------------------------------------------------------------------------------------------- | -------- |
-| enum('normal', 'leftTwitch', 'happy', 'content', 'squint', 'simple', 'dizzy', 'wink', 'heart') | No       |
+| enum('normal', 'leftTwitch', 'happy', 'content', 'squint', 'simple', 'dizzy', 'wink', 'heart', 'monolid') | No       |
 
 ---
 
@@ -174,7 +174,7 @@ Type of hair
 
 | Type                                                                            | Required |
 | ------------------------------------------------------------------------------- | -------- |
-| enum('none', 'long', 'bun', 'short', 'pixie', 'balding', 'buzz', 'afro', 'bob') | No       |
+| enum('none', 'long', 'bun', 'short', 'pixie', 'balding', 'buzz', 'afro', 'bob', 'bangs') | No       |
 
 ---
 
@@ -184,7 +184,7 @@ The color of the hair
 
 | Type                                                                | Required |
 | ------------------------------------------------------------------- | -------- |
-| enum('blonde', 'orange', 'black', 'white', 'brown', 'blue', 'pink') | No       |
+| enum('blonde', 'orange', 'black', 'white', 'brown', 'blue', 'pink', 'darkBrown', 'auburn', 'ginger', 'grey', 'platinum', 'green', 'purple') | No       |
 
 ---
 
@@ -204,7 +204,7 @@ The color of the hat
 
 | Type                                           | Required |
 | ---------------------------------------------- | -------- |
-| enum('white', 'blue', 'black', 'green', 'red') | No       |  |
+| enum('white', 'blue', 'black', 'green', 'red', 'grey', 'navy', 'teal', 'yellow', 'orange', 'pink', 'purple', 'tan', 'brown') | No       |  |
 
 ---
 
@@ -265,7 +265,7 @@ The color of the skin
 
 | Type                                                     | Required |
 | -------------------------------------------------------- | -------- |
-| enum('light', 'yellow', 'brown', 'dark', 'red', 'black') | No       |
+| enum('light', 'yellow', 'brown', 'dark', 'red', 'black', 'porcelain', 'tan', 'olive', 'chestnut', 'espresso', 'ebony') | No       |
 
 ---
 
