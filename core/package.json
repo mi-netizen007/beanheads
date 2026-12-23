@@ -1,5 +1,5 @@
 {
-  "version": "0.3.3",
+  "version": "0.4.0",
   "license": "MIT",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
@@ -27,7 +27,7 @@
   },
   "name": "beanheads",
   "author": "Robert Broersma",
-  "module": "dist/core.esm.js",
+  "module": "dist/beanheads.esm.js",
   "devDependencies": {
     "@types/react": "^16.9.41",
     "@types/react-dom": "^16.9.8",
@@ -37,5 +37,10 @@
     "tsdx": "^0.13.2",
     "tslib": "^2.0.0",
     "typescript": "^3.9.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mi-netizen007/beanheads.git",
+    "directory": "core"
   }
 }
