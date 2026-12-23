@@ -205,8 +205,16 @@ export const colors = {
   },
   bgColors: {
     blue: '#85c5e5',
-    // green: '#89D86F',
-    // red: '#ED9191',
+    sky: '#9FD3F2',
+    mint: '#9EDFC2',
+    lemon: '#F5E08A',
+    peach: '#F7BE9A',
+    rose: '#F2A7C0',
+    lilac: '#C7B3EF',
+    sand: '#E3CFA8',
+    slate: '#8E9AAF',
+    // Leaves whatever is behind the avatar showing.
+    none: 'transparent',
   },
   outline: '#592d3d',
   white: '#ffffff',

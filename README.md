@@ -104,7 +104,7 @@ The color of the circular background
 
 | Type         | Required |
 | ------------ | -------- |
-| enum('blue') | No       |
+| enum('blue', 'sky', 'mint', 'lemon', 'peach', 'rose', 'lilac', 'sand', 'slate', 'none') | No       |
 
 ---
 
