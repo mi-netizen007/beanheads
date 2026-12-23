@@ -64,3 +64,6 @@ export const Front = ({ hairColor }: HairProps) => {
     </>
   )
 }
+
+// How high the hair reaches under a hat, for hats that sit around it.
+export const top = 144

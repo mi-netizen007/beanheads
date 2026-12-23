@@ -22,6 +22,7 @@ interface BaseProps {
     Front: React.ComponentType<HairProps>
     Back: React.ComponentType<HairProps>
     hatScale?: number
+    top?: number
   }
   facialHair: React.ComponentType<FacialHairProps>
   accessory: React.ComponentType
@@ -29,6 +30,7 @@ interface BaseProps {
   hat: {
     Front: React.ComponentType<ClothingProps & HatProps>
     Back: React.ComponentType<ClothingProps & HatProps>
+    hairline?: (hairTop?: number) => string
   }
   body: {
     Front: React.ComponentType<BodyProps>
@@ -83,8 +85,10 @@ export const Base = React.forwardRef<SVGSVGElement, BaseProps>(
   ) => {
     const { skin } = useTheme()
 
-    const { Front: FrontHair, Back: BackHair, hatScale } = hair
-    const { Front: FrontHat, Back: BackHat } = hat
+    const { Front: FrontHair, Back: BackHair, hatScale, top: hairTop } = hair
+    const { Front: FrontHat, Back: BackHat, hairline } = hat
+    const hasHat = FrontHat !== Noop
+    const hatHairline = hairline && hairline(hairTop)
     const { Front: FrontBody, Back: BackBody } = body
     const {
       Front: ClothingFront,
@@ -102,8 +106,12 @@ export const Base = React.forwardRef<SVGSVGElement, BaseProps>(
         {mask && <Mask id="mask" />}
         <g mask={mask ? `url(#mask)` : undefined}>
           {mask && <BgCircle circleColor={circleColor} />}
-          <BackHat color={hatColor} scale={hatScale} />
-          <BackHair hairColor={hairColor} hasHat={FrontHat !== Noop} />
+          <BackHat color={hatColor} scale={hatScale} hairTop={hairTop} />
+          <BackHair
+            hairColor={hairColor}
+            hasHat={hasHat}
+            hatHairline={hatHairline}
+          />
           <path
             d="M610,758.72c90.76,0,72,114.24,72.87,241.28H610Z"
             fill={skin.base}
@@ -202,9 +210,13 @@ export const Base = React.forwardRef<SVGSVGElement, BaseProps>(
           <Eyes withLashes={lashes} />
           <Mouth lipColor={lipColor} />
           {faceMask && <FaceMask color={faceMaskColor} />}
-          <FrontHair hairColor={hairColor} hasHat={FrontHat !== Noop} />
+          <FrontHair
+            hairColor={hairColor}
+            hasHat={hasHat}
+            hatHairline={hatHairline}
+          />
           <Eyebrows />
-          <FrontHat color={hatColor} scale={hatScale} />
+          <FrontHat color={hatColor} scale={hatScale} hairTop={hairTop} />
           <Accessory />
         </g>
       </svg>

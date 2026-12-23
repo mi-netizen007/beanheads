@@ -25,6 +25,9 @@ import * as BobCut from '../components/hair/BobCut'
 
 import * as Beanie from '../components/hats/Beanie'
 import * as Turban from '../components/hats/Turban'
+import * as Cap from '../components/hats/Cap'
+import * as Cowboy from '../components/hats/Cowboy'
+import * as Headphones from '../components/hats/Headphones'
 
 import * as Chest from '../components/bodies/Chest'
 import * as Breasts from '../components/bodies/Breasts'
@@ -144,8 +147,19 @@ export const hatMap = {
   none3: { Front: Noop, Back: Noop },
   none4: { Front: Noop, Back: Noop },
   none5: { Front: Noop, Back: Noop },
+  // Keeps about 70% of random characters hatless with the hats below.
+  none6: { Front: Noop, Back: Noop },
+  none7: { Front: Noop, Back: Noop },
+  none8: { Front: Noop, Back: Noop },
+  none9: { Front: Noop, Back: Noop },
+  none10: { Front: Noop, Back: Noop },
+  none11: { Front: Noop, Back: Noop },
+  none12: { Front: Noop, Back: Noop },
   beanie: Beanie,
   turban: Turban,
+  cap: Cap,
+  cowboy: Cowboy,
+  headphones: Headphones,
 }
 
 export const bodyMap = {
