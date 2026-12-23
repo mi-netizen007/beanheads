@@ -194,7 +194,7 @@ Type of hat
 
 | Type                                                                 | Required |
 | -------------------------------------------------------------------- | -------- |
-| enum('none', 'none2', 'none3', 'none4', 'none5', 'beanie', 'turban') | No       |
+| enum('none', 'none2', 'none3', 'none4', 'none5', 'beanie', 'turban', 'none6', 'none7', 'none8', 'none9', 'none10', 'none11', 'none12', 'cap', 'cowboy', 'headphones') | No       |
 
 ---
 
