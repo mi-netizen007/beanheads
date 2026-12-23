@@ -28,6 +28,12 @@ import * as Turban from '../components/hats/Turban'
 import * as Cap from '../components/hats/Cap'
 import * as Cowboy from '../components/hats/Cowboy'
 import * as Headphones from '../components/hats/Headphones'
+import * as Antennae from '../components/hats/Antennae'
+import { BigEyes } from './eyes/BigEyes'
+import { AlienEyes } from './eyes/AlienEyes'
+import { CyclopsEye } from './eyes/CyclopsEye'
+import { cyclopsEyebrows } from './eyebrows/Cyclops'
+import { cyclopsAccessories } from './accessories/Cyclops'
 
 import * as Chest from '../components/bodies/Chest'
 import * as Breasts from '../components/bodies/Breasts'
@@ -76,6 +82,9 @@ export const eyesMap = {
   dizzy: DizzyEyes,
   wink: WinkEyes,
   heart: HeartEyes,
+  big: BigEyes,
+  alien: AlienEyes,
+  cyclops: CyclopsEye,
 }
 
 export const eyebrowsMap = {
@@ -84,6 +93,7 @@ export const eyebrowsMap = {
   serious: SeriousEyebrows,
   angry: AngryEyebrows,
   concerned: ConcernedEyebrows,
+  none: Noop,
 }
 
 export const mouthsMap = {
@@ -160,6 +170,7 @@ export const hatMap = {
   cap: Cap,
   cowboy: Cowboy,
   headphones: Headphones,
+  antennae: Antennae,
 }
 
 export const bodyMap = {
@@ -231,12 +242,19 @@ export const Avatar = React.forwardRef<SVGSVGElement, AvatarProps>(
     const skin = colors.skin[skinTone]
 
     const Eyes = eyesMap[eyes]
-    const Eyebrows = eyebrowsMap[eyebrows]
+    // The brows and glasses are drawn for two eyes; a cyclops gets one.
+    const cyclops = eyes === 'cyclops'
+    const Eyebrows = cyclops
+      ? cyclopsEyebrows[eyebrows as keyof typeof cyclopsEyebrows] || Noop
+      : eyebrowsMap[eyebrows]
     const Mouth = mouthsMap[mouth]
     const Hair = hairMap[hair]
     const FacialHair = facialHairMap[facialHair]
     const Clothing = clothingMap[clothing]
-    const Accessory = accessoryMap[accessory]
+    const Accessory =
+      (cyclops &&
+        cyclopsAccessories[accessory as keyof typeof cyclopsAccessories]) ||
+      accessoryMap[accessory]
     const Graphic = graphicsMap[graphic]
     const Hat = hatMap[hat]
     const Body = bodyMap[body]

@@ -24,6 +24,22 @@ export const colors = {
       base: '#754437',
       shadow: '#6B3D34',
     },
+    alien: {
+      base: '#9BD77C',
+      shadow: '#7DBF5E',
+    },
+    sky: {
+      base: '#8FC3F0',
+      shadow: '#71AADF',
+    },
+    lilac: {
+      base: '#C3A6EE',
+      shadow: '#A989DE',
+    },
+    moon: {
+      base: '#C4CAD2',
+      shadow: '#A7AFB9',
+    },
   },
   hair: {
     blonde: {
